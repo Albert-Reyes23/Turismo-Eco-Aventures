@@ -5,7 +5,7 @@ import Icon from "../ui/Icon";
 export default function ExcursionCard({ excursion, index = 0, favorite, onFavorite }) {
   return <Reveal delay={index * 65} className="tour-card">
     <div className="tour-image-wrap">
-      <Link to={`/tour/${excursion.slug}`} aria-label={`Ver ${excursion.title}`}><img src={excursion.image} alt={excursion.title} loading="lazy" /></Link>
+      <Link to={`/tour/${excursion.slug}`} aria-label={`Ver ${excursion.title}`}><img src={excursion.image} alt={excursion.title} loading="lazy" sizes="(max-width: 720px) calc(100vw - 20px), (max-width: 1000px) 50vw, 33vw" /></Link>
       <span className="tour-category">{excursion.category}</span>
       <button className={`heart-button ${favorite ? "active" : ""}`} onClick={onFavorite} aria-label={favorite ? "Quitar de favoritos" : "Agregar a favoritos"} aria-pressed={favorite}><Icon name="heart" size={19} filled={favorite}/></button>
     </div>
