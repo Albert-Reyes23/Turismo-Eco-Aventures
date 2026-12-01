@@ -10,7 +10,7 @@ export default function Hero({ query, setQuery }) {
     <div className="hero-content section-shell">
       <div className="hero-copy reveal is-visible">
         <div className="hero-kicker"><span>Descubre República Dominicana</span><span className="line"/></div>
-        <h1>El Caribe que<br/><em>no se olvida.</em></h1>
+        <h1>El Caribe mas<br/><em>autentico.</em></h1>
         <p>Experiencias seleccionadas, atención local y cada detalle resuelto para que tú solo te dediques a vivirlo.</p>
         <form className="search-panel" onSubmit={submit} role="search">
           <div className="search-field"><Icon name="search"/><label htmlFor="hero-search"><span>¿A dónde quieres ir?</span><input id="hero-search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Saona, Samaná, Punta Cana..."/></label></div>

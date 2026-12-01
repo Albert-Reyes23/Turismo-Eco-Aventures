@@ -8,11 +8,11 @@ export default function Footer() {
           <div className="footer-brand">
             <a href="#home" className="brand">
               <span className="brand-mark">
-                <span>EA</span>
+                <span>ME</span>
               </span>
               <span className="brand-copy">
-                <strong>Eco Adventures</strong>
-                <small>Punta Cana</small>
+                <strong>Miches</strong>
+                <small>Experience</small>
               </span>
             </a>
             <p>
@@ -48,11 +48,11 @@ export default function Footer() {
           <div>
             <h3>Hablemos</h3>
             <a href="tel:+18294219136">+1 (829) 421-9136</a>
-            <a href="mailto:info@ecoadventurespc.com">
-              info@ecoadventurespc.com
+            <a href="mailto:hola@michesexperience.com">
+              hola@michesexperience.com
             </a>
             <p>
-              Punta Cana
+              Miches, El Seibo
               <br />
               República Dominicana
             </p>
@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <span>
-            © 2026 Eco Adventures Punta Cana. Todos los derechos reservados.
+            © 2026 Miches Experience. Todos los derechos reservados.
           </span>
           <span>
             <Icon name="mapPin" size={15} /> Hecho con cariño en República

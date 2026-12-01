@@ -11,13 +11,13 @@ import ContactSection from "../components/contact/ContactSection";
 import Icon from "../components/ui/Icon";
 
 export default function Home() {
-  const [theme, setTheme] = useState(() => localStorage.getItem("ea-theme") || "light");
+  const [theme, setTheme] = useState(() => localStorage.getItem("me-theme") || "light");
   const [query, setQuery] = useState("");
   const [showTop, setShowTop] = useState(false);
-  const [favorites, setFavorites] = useState(() => JSON.parse(localStorage.getItem("ea-favorites") || "[]"));
+  const [favorites, setFavorites] = useState(() => JSON.parse(localStorage.getItem("me-favorites") || "[]"));
 
-  useEffect(() => { document.documentElement.dataset.theme = theme; localStorage.setItem("ea-theme", theme); }, [theme]);
-  useEffect(() => localStorage.setItem("ea-favorites", JSON.stringify(favorites)), [favorites]);
+  useEffect(() => { document.documentElement.dataset.theme = theme; localStorage.setItem("me-theme", theme); }, [theme]);
+  useEffect(() => localStorage.setItem("me-favorites", JSON.stringify(favorites)), [favorites]);
   useEffect(() => { const onScroll = () => setShowTop(window.scrollY > 900); onScroll(); window.addEventListener("scroll", onScroll, { passive: true }); return () => window.removeEventListener("scroll", onScroll); }, []);
 
   const actions = useMemo(() => ({

@@ -22,9 +22,9 @@ export default function Navbar({ theme, toggleTheme, favorites }) {
 
   return <header className={`site-header ${scrolled || open ? "is-scrolled" : ""} ${open ? "menu-open" : ""}`}>
     <div className="nav-shell">
-      <a href="#home" className="brand" aria-label="Eco Adventures, inicio">
-        <span className="brand-mark"><span>EA</span></span>
-        <span className="brand-copy"><strong>Eco Adventures</strong><small>Punta Cana</small></span>
+      <a href="#home" className="brand" aria-label="Miches Experience, inicio">
+        <span className="brand-mark"><span>ME</span></span>
+        <span className="brand-copy"><strong>Miches</strong><small>Experience</small></span>
       </a>
       <nav className="desktop-nav" aria-label="Navegación principal">{links.map(([label, id]) => <a href={`#${id}`} key={id}>{label}</a>)}</nav>
       <div className="nav-actions">
