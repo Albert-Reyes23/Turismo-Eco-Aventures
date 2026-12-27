@@ -11,12 +11,12 @@ const faqs = [
   {
     question: "¿Cuál es la política de cancelación?",
     answer:
-      "Puedes cancelar sin cargos hasta 24 horas antes de la salida. Algunas experiencias privadas o estacionales pueden tener condiciones distintas, siempre visibles antes de reservar.",
+      "Puedes cancelar sin cargos hasta 24 horas antes de la salida. las experiencias privadas o estacionales pueden tener condiciones distintas, siempre visibles antes de reservar.",
   },
   {
     question: "¿Las excursiones son aptas para niños?",
     answer:
-      "Muchas sí. En cada experiencia indicamos la edad recomendada y nuestro equipo puede ayudarte a elegir la opción más cómoda para tu familia.",
+      "Muchas sí. Siempre en cada experiencia indicamos la edad recomendada y nuestro equipo puede ayudarte a elegir la opción más cómoda para tu familia.",
   },
   {
     question: "¿Cómo confirmo mi reserva?",
